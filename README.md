@@ -2,14 +2,6 @@
 
 a lightweight shell for Windows and Linux.
 
-## Features
-
-- Built-in commands
-- External command execution
-- Command history with timestamps
-- Dynamic TAB completion
-- Custom error handling
-
 ## Requirements
 
 - [Go](https://go.dev/dl/) (version specified in `go.mod`)
